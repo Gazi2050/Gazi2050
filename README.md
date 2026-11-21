@@ -1,18 +1,12 @@
 <div align="center">
 <h1 align="center"><a href="https://gazinahian.vercel.app" target="_blank"><code>Gazi Nahian</code></a></h1>
-
-Backend-focused Full Stack Engineer — building clean APIs, web & mobile apps.
-
+<h3 align="center">Full Stack Engineer building and shipping AI agents and full-stack products end to end, from data and API design to web and mobile delivery and production ownership.</h3>
 <br/>
 
 | Mail | LinkedIn | X | dev.to | Daily.dev |
 |:----:|:--------:|:-:|:------:|:---------:|
 | <a href="mailto:gazinahian.dev@gmail.com"><img src="https://files.catbox.moe/pb704j.svg" width="50" /></a> | <a href="https://www.linkedin.com/in/gazi-nahian/" target="_blank"><img src="https://files.catbox.moe/ze0x7k.svg" width="50" /></a> | <a href="https://x.com/gazi_2050" target="_blank"><img src="https://files.catbox.moe/yhz3zi.svg" width="50" /></a> | <a href="https://dev.to/gazi2050" target="_blank"><img src="https://files.catbox.moe/1dht9r.svg" width="50" /></a> | <a href="https://daily.dev/gazi2050" target="_blank"><img src="https://files.catbox.moe/1m57ky.svg" width="50" /></a> |
 </div>
-
-<br/>
-
-<h3 align="center">I like turning ideas into simple, clean, and reliable products — designing solid backend systems, clean APIs, and experimenting to make developer life easier.</h3>
 
 <br/>
 
