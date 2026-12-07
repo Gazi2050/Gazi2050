@@ -184,10 +184,10 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/Gazi2050/Luma"><b>Luma</b></a></td>
+      <td><a href="https://github.com/Gazi2050/korvex"><b>Korvex</b></a></td>
       <td align="center">Interpreted Language</td>
-      <td>A minimal interpreted programming language built from scratch in Go, with a clean and simple syntax.</td>
-      <td align="center"><img src="https://files.catbox.moe/dw11ro.svg" width="40" alt="Go" /></td>
+      <td>A fast, lightweight, safe interpreted programming language built from scratch in Rust, with a register-based bytecode VM.</td>
+      <td align="center"><img src="https://files.catbox.moe/12cs1x.svg" width="40" alt="Rust" /></td>
     </tr>
   </tbody>
 </table>
