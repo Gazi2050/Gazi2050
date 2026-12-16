@@ -8,9 +8,9 @@
 
 <p align="center"><b>Full-Stack Engineer — AI Agents, RAG & Cyber Security</b></p>
 
-I’m a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I have built production web, mobile, and AI-powered products end to end — from frontend interfaces and APIs to databases, cloud deployment, testing, and iteration.
-
-Currently, I work on production AI agents, including an AI-coworker system deployed in the cloud with Cloudflare Workers AI, and automated documentation systems using RAG. Alongside full-stack and AI development, I have knowledge of cybersecurity and focus on secure authentication, access control, and safe deployment practices. I care about clean architecture and software people can rely on in production, not just demonstrations. I’m also the creator of PocketBot, an open-source AI platform built with Next.js, TypeScript, Convex, and Clerk.
+<h3>
+I'm a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I build production web, mobile, and AI-powered products end to end — and stay with them in production through testing and iteration. I work on AI agents and RAG systems, with knowledge of cybersecurity, clean architecture, and software people can rely on — not just demos.
+</h3>
 
 <h3 align="center">
   <a href="https://gazinahian.vercel.app"><b>[ Portfolio ]</b></a> ·
