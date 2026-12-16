@@ -10,7 +10,13 @@
 
 I design, build, and ship AI agents and full-stack products end to end — from data and API design to web, mobile, terminal, and desktop delivery — and stay with them in production through testing and iteration. I like clean architecture and software people can rely on, not just good demos.
 
-Chattogram, Bangladesh (UTC+6) · [Portfolio](https://gazinahian.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gazi-nahian) · [X](https://x.com/gazi_2050) · [dev.to](https://dev.to/gazi2050) · gazinahian.dev@gmail.com
+<h3 align="center">
+  <a href="https://gazinahian.vercel.app"><b>[ Portfolio ]</b></a> ·
+  <a href="https://www.linkedin.com/in/gazi-nahian"><b>[ LinkedIn ]</b></a> ·
+  <a href="https://x.com/gazi_2050"><b>[ X ]</b></a> ·
+  <a href="https://dev.to/gazi2050"><b>[ dev.to ]</b></a> ·
+  <a href="mailto:gazinahian.dev@gmail.com"><b>[ Email ]</b></a>
+</h3>
 
 ## GitHub Stats
 
@@ -44,8 +50,7 @@ Chattogram, Bangladesh (UTC+6) · [Portfolio](https://gazinahian.vercel.app) · 
 
 ## Open Source
 
-[native-toast](https://github.com/native-craft/native-toast) (React Native/Expo toast library) · [Ripple PR #548](https://github.com/Ripple-TS/ripple/pull/548)
-
-## Stack
-
-TypeScript · Go · Rust · Python · React · Next.js · React Native · Svelte · Node.js · NestJS · FastAPI · PostgreSQL · Convex · AI Agents · RAG · LLMs · Cloudflare · Docker · Linux
+| Contribution | Type | Description | Stack |
+|---|---|---|---|
+| [native-toast](https://github.com/native-craft/native-toast) | Toast Library | Hot toast notifications for React Native & Expo with zero dependencies and theme support. | React Native · Expo · TypeScript |
+| [Ripple PR #548](https://github.com/Ripple-TS/ripple/pull/548) | TypeScript Framework | Open-source contribution to Ripple, a TypeScript framework. | TypeScript |
