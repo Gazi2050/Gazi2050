@@ -57,7 +57,7 @@ gazinahian.dev@gmail.com
 | **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU-accelerated terminal, code editor, and Git tools.** | **Tauri · Rust · TypeScript** |
 | **[Hex](https://github.com/Gazi2050/Hex)** | **Mobile App** | **Local-first habit tracker with streaks and priority pins, no account needed.** | **Expo · React Native · TypeScript** |
 | **[gli](https://github.com/Gazi2050/gli)** | **CLI Tool** | **Git wrapper that turns complex workflows into simple terminal commands.** | **Go** |
-| **[Korvex](https://github.com/Gazi2050/korvex)** | **Language** | **Fast, safe interpreted language with a register-based bytecode VM, built from scratch.** | **Rust** |
+| **[Korvex](https://github.com/Gazi2050/korvex)** | **Programming Language** | **Fast, safe interpreted language with a register-based bytecode VM, built from scratch.** | **Rust** |
 
 <h2 align="center">Open Source</h2>
 
