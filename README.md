@@ -4,11 +4,13 @@
   </a>
 </div>
 
-# Hi, I'm Gazi Nahian
+<h1 align="center">👋 Hi, I'm Gazi!</h1>
 
-**Full-Stack Engineer — AI Agents, RAG & Cyber Security**
+<p align="center"><b>Full-Stack Engineer — AI Agents, RAG & Cyber Security</b></p>
 
-I design, build, and ship AI agents and full-stack products end to end — from data and API design to web, mobile, terminal, and desktop delivery — and stay with them in production through testing and iteration. I like clean architecture and software people can rely on, not just good demos.
+I’m a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I have built production web, mobile, and AI-powered products end to end — from frontend interfaces and APIs to databases, cloud deployment, testing, and iteration.
+
+Currently, I work on production AI agents, including an AI-coworker system deployed in the cloud with Cloudflare Workers AI, and automated documentation systems using RAG. Alongside full-stack and AI development, I have knowledge of cybersecurity and focus on secure authentication, access control, and safe deployment practices. I care about clean architecture and software people can rely on in production, not just demonstrations. I’m also the creator of PocketBot, an open-source AI platform built with Next.js, TypeScript, Convex, and Clerk.
 
 <h3 align="center">
   <a href="https://gazinahian.vercel.app"><b>[ Portfolio ]</b></a> ·
@@ -25,7 +27,7 @@ gazinahian.dev@gmail.com
 
 </div>
 
-## GitHub Stats
+<h2 align="center">GitHub Stats</h2>
 
 <div align="center">
 
@@ -45,19 +47,19 @@ gazinahian.dev@gmail.com
 
 </div>
 
-## Selected Projects
+<h2 align="center">Selected Projects</h2>
 
 | Project | Type | Description | Stack |
 |---|---|---|---|
-| [PocketBot](https://github.com/Gazi2050/PocketBot) | AI Platform | Open-source AI platform with streaming, long-term memory, and shareable artifacts. | Next.js · TypeScript · Convex · Clerk |
-| [Rex](https://github.com/Gazi2050/rex) | Desktop Terminal | Workspace terminal with GPU-accelerated terminal, code editor, and Git tools. | Tauri · Rust · TypeScript |
-| [Hex](https://github.com/Gazi2050/Hex) | Mobile App | Local-first habit tracker with streaks and priority pins, no account needed. | Expo · React Native · TypeScript |
-| [gli](https://github.com/Gazi2050/gli) | CLI Tool | Git wrapper that turns complex workflows into simple terminal commands. | Go |
-| [Korvex](https://github.com/Gazi2050/korvex) | Language | Fast, safe interpreted language with a register-based bytecode VM, built from scratch. | Rust |
+| **[PocketBot](https://github.com/Gazi2050/PocketBot)** | **AI Platform** | **Open-source AI platform with streaming, long-term memory, and shareable artifacts.** | **Next.js · TypeScript · Convex · Clerk** |
+| **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU-accelerated terminal, code editor, and Git tools.** | **Tauri · Rust · TypeScript** |
+| **[Hex](https://github.com/Gazi2050/Hex)** | **Mobile App** | **Local-first habit tracker with streaks and priority pins, no account needed.** | **Expo · React Native · TypeScript** |
+| **[gli](https://github.com/Gazi2050/gli)** | **CLI Tool** | **Git wrapper that turns complex workflows into simple terminal commands.** | **Go** |
+| **[Korvex](https://github.com/Gazi2050/korvex)** | **Language** | **Fast, safe interpreted language with a register-based bytecode VM, built from scratch.** | **Rust** |
 
-## Open Source
+<h2 align="center">Open Source</h2>
 
 | Contribution | Type | Description | Stack |
 |---|---|---|---|
-| [native-toast](https://github.com/native-craft/native-toast) | Toast Library | Hot toast notifications for React Native & Expo with zero dependencies and theme support. | React Native · Expo · TypeScript |
-| [Ripple PR #548](https://github.com/Ripple-TS/ripple/pull/548) | TypeScript Framework | Open-source contribution to Ripple, a TypeScript framework. | TypeScript |
+| **[native-toast](https://github.com/native-craft/native-toast)** | **Toast Library** | **Hot toast notifications for React Native & Expo with zero dependencies and theme support.** | **React Native · Expo · TypeScript** |
+| **[Ripple PR #548](https://github.com/Ripple-TS/ripple/pull/548)** | **TypeScript Framework** | **Open-source contribution to Ripple, a TypeScript framework.** | **TypeScript** |
