@@ -54,9 +54,9 @@ gazinahian.dev@gmail.com
 | Project | Type | Description | Stack |
 |---|---|---|---|
 | **[PocketBot](https://github.com/Gazi2050/PocketBot)** | **AI Platform** | **Open-source AI platform with streaming, long-term memory, and shareable artifacts.** | **Next.js · TypeScript · Convex · Clerk** |
-| **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU acceleration, code editor, and Git tools, integrated with AI commit.** | **Tauri · Rust · TypeScript** |
+| **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU acceleration, code editor, and Git tools.** | **Tauri · Rust · TypeScript** |
 | **[Hex](https://github.com/Gazi2050/Hex)** | **Mobile App** | **Local-first habit tracker with streaks and priority pins, no account needed.** | **Expo · React Native · TypeScript** |
-| **[gli](https://github.com/Gazi2050/gli)** | **CLI Tool** | **Git wrapper that turns complex workflows into simple terminal commands, with AI commit.** | **Go · Git** |
+| **[gli](https://github.com/Gazi2050/gli)** | **CLI Tool** | **Git wrapper that turns complex workflows into simple terminal commands.** | **Go · Git** |
 | **[cleanup](https://github.com/Gazi2050/cleanup)** | **System Tool** | **Interactive Linux cleanup TUI that simplifies system maintenance with smart sudo handling and live progress.** | **Go · Linux** |
 
 <h2 align="center">Open Source</h2>
