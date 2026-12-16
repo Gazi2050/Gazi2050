@@ -9,7 +9,7 @@
 <p align="center"><b>Full-Stack Engineer — AI Agents, RAG & Cyber Security</b></p>
 
 <h4>
-I'm a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I build production web, mobile, and AI-powered products end to end — and stay with them in production through testing and iteration. I work on AI agents and RAG systems, with knowledge of cybersecurity, clean architecture, and software people can rely on — not just demos.
+I'm a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I have built production web, mobile, and AI-powered products end to end — and stay with them in production through testing and iteration. I work on AI agents and RAG systems, with knowledge of cyber security, clean architecture, and software people can rely on — not just demos.
 </h4>
 
 <h3 align="center">
@@ -54,7 +54,7 @@ gazinahian.dev@gmail.com
 | Project | Type | Description | Stack |
 |---|---|---|---|
 | **[PocketBot](https://github.com/Gazi2050/PocketBot)** | **AI Platform** | **Open-source AI platform with streaming, long-term memory, and shareable artifacts.** | **Next.js · TypeScript · Convex · Clerk** |
-| **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU-accelerated terminal, code editor, and Git tools, integrated with AI commit.** | **Tauri · Rust · TypeScript** |
+| **[Rex](https://github.com/Gazi2050/rex)** | **Desktop Terminal** | **Workspace terminal with GPU acceleration, code editor, and Git tools, integrated with AI commit.** | **Tauri · Rust · TypeScript** |
 | **[Hex](https://github.com/Gazi2050/Hex)** | **Mobile App** | **Local-first habit tracker with streaks and priority pins, no account needed.** | **Expo · React Native · TypeScript** |
 | **[gli](https://github.com/Gazi2050/gli)** | **CLI Tool** | **Git wrapper that turns complex workflows into simple terminal commands, with AI commit.** | **Go · Git** |
 | **[cleanup](https://github.com/Gazi2050/cleanup)** | **System Tool** | **Interactive Linux cleanup TUI that simplifies system maintenance with smart sudo handling and live progress.** | **Go · Linux** |
