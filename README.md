@@ -19,6 +19,8 @@ I'm a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I
   <a href="https://dev.to/gazi2050"><b>[ dev.to ]</b></a>
 </h3>
 
+<p align="center"><b>Contact me at</b></p>
+
 <div align="center">
 
 ```
