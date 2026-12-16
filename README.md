@@ -8,9 +8,9 @@
 
 <p align="center"><b>Full-Stack Engineer — AI Agents, RAG & Cyber Security</b></p>
 
-<h3>
+<h4>
 I'm a full-stack engineer based in Chattogram, Bangladesh (UTC+6). Since 2023, I build production web, mobile, and AI-powered products end to end — and stay with them in production through testing and iteration. I work on AI agents and RAG systems, with knowledge of cybersecurity, clean architecture, and software people can rely on — not just demos.
-</h3>
+</h4>
 
 <h3 align="center">
   <a href="https://gazinahian.vercel.app"><b>[ Portfolio ]</b></a> ·
