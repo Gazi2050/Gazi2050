@@ -14,9 +14,16 @@ I design, build, and ship AI agents and full-stack products end to end — from 
   <a href="https://gazinahian.vercel.app"><b>[ Portfolio ]</b></a> ·
   <a href="https://www.linkedin.com/in/gazi-nahian"><b>[ LinkedIn ]</b></a> ·
   <a href="https://x.com/gazi_2050"><b>[ X ]</b></a> ·
-  <a href="https://dev.to/gazi2050"><b>[ dev.to ]</b></a> ·
-  <a href="mailto:gazinahian.dev@gmail.com"><b>[ Email ]</b></a>
+  <a href="https://dev.to/gazi2050"><b>[ dev.to ]</b></a>
 </h3>
+
+<div align="center">
+
+```
+gazinahian.dev@gmail.com
+```
+
+</div>
 
 ## GitHub Stats
 
