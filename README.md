@@ -25,6 +25,11 @@ Chattogram, Bangladesh (UTC+6) · [Portfolio](https://gazinahian.vercel.app) · 
   <img src="https://git-status-2050.vercel.app/status/languages?theme=light" alt="Top languages" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://git2050.vercel.app/graph?theme=dark" />
+  <img src="https://git2050.vercel.app/graph?theme=light" alt="Contribution graph" />
+</picture>
+
 </div>
 
 ## Selected Projects
